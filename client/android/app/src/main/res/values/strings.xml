@@ -1,0 +1,5 @@
+<resources>
+    <string name="open_settings_to_connect">Open Settings to connect your archive</string>
+    <string name="archive_load_failed">%1$s · Tap Refresh to retry</string>
+    <string name="loading_archive">Loading your archive…</string>
+</resources>
